@@ -1,0 +1,9 @@
+"population","sample_size","checkpoint_sample_size","matches_checkpoint"
+"Full release",356158,356158,TRUE
+"Geographically eligible",350386,350386,TRUE
+"Broader descriptive",349623,349623,TRUE
+"Broader regression",273287,273287,TRUE
+"Broader regression including territories",277732,277732,TRUE
+"Broader regression 2025 interviews",257489,257489,TRUE
+"Restricted descriptive",337184,337184,TRUE
+"Restricted regression",263545,263545,TRUE

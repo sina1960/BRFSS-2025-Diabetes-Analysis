@@ -1,0 +1,315 @@
+
+ Crude income 
+
+Call:
+svyglm(formula = diabetes_alt ~ income_cat, design = brfss_alt_primary, 
+    family = quasibinomial())
+
+Survey design:
+brfss_alt_primary <- subset(brfss_design, alt_eligible)
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  -2.78365    0.06184 -45.013  < 2e-16 ***
+income_cat1   1.17286    0.09131  12.845  < 2e-16 ***
+income_cat2   1.67459    0.08247  20.305  < 2e-16 ***
+income_cat3   1.35309    0.07994  16.926  < 2e-16 ***
+income_cat4   1.38492    0.07355  18.829  < 2e-16 ***
+income_cat5   1.17422    0.06998  16.780  < 2e-16 ***
+income_cat6   1.00987    0.06931  14.570  < 2e-16 ***
+income_cat7   0.81363    0.06781  11.998  < 2e-16 ***
+income_cat8   0.71350    0.07058  10.109  < 2e-16 ***
+income_cat9   0.51782    0.07112   7.281 3.32e-13 ***
+income_cat10  0.26173    0.07809   3.352 0.000803 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for quasibinomial family taken to be 1.000004)
+
+Number of Fisher Scoring iterations: 5
+
+
+ Crude education 
+
+Call:
+svyglm(formula = diabetes_alt ~ education_cat, design = brfss_alt_primary, 
+    family = quasibinomial())
+
+Survey design:
+brfss_alt_primary <- subset(brfss_design, alt_eligible)
+
+Coefficients:
+               Estimate Std. Error  t value Pr(>|t|)    
+(Intercept)    -2.28964    0.01900 -120.532  < 2e-16 ***
+education_cat1  1.14217    0.23685    4.822 1.42e-06 ***
+education_cat2  0.95969    0.07111   13.496  < 2e-16 ***
+education_cat3  0.76526    0.05804   13.186  < 2e-16 ***
+education_cat4  0.39419    0.02871   13.730  < 2e-16 ***
+education_cat5  0.44798    0.02847   15.736  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for quasibinomial family taken to be 1.000004)
+
+Number of Fisher Scoring iterations: 4
+
+
+ Primary adjusted 
+
+Call:
+svyglm(formula = broader_formula, design = brfss_alt_primary, 
+    family = quasibinomial())
+
+Survey design:
+brfss_alt_primary <- subset(brfss_design, alt_eligible)
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    -5.42084    0.12240 -44.287  < 2e-16 ***
+income_cat1     1.12989    0.09769  11.566  < 2e-16 ***
+income_cat2     1.29624    0.08771  14.779  < 2e-16 ***
+income_cat3     1.05797    0.08592  12.313  < 2e-16 ***
+income_cat4     1.11086    0.07807  14.230  < 2e-16 ***
+income_cat5     0.96246    0.07365  13.069  < 2e-16 ***
+income_cat6     0.83105    0.07134  11.649  < 2e-16 ***
+income_cat7     0.68226    0.06887   9.907  < 2e-16 ***
+income_cat8     0.62817    0.07022   8.946  < 2e-16 ***
+income_cat9     0.48601    0.07006   6.937 4.01e-12 ***
+income_cat10    0.26898    0.07664   3.509 0.000449 ***
+education_cat1  0.38593    0.27176   1.420 0.155573    
+education_cat2  0.33918    0.08210   4.131 3.61e-05 ***
+education_cat3  0.31571    0.06213   5.081 3.75e-07 ***
+education_cat4  0.20046    0.03364   5.959 2.54e-09 ***
+education_cat5  0.25435    0.03167   8.031 9.73e-16 ***
+age_cat2        0.29446    0.15008   1.962 0.049758 *  
+age_cat3        0.95187    0.13240   7.190 6.51e-13 ***
+age_cat4        1.46376    0.12586  11.630  < 2e-16 ***
+age_cat5        2.08301    0.11992  17.370  < 2e-16 ***
+age_cat6        2.41854    0.11579  20.887  < 2e-16 ***
+age_cat7        2.89280    0.11525  25.099  < 2e-16 ***
+age_cat8        3.16478    0.11357  27.866  < 2e-16 ***
+age_cat9        3.26467    0.11176  29.211  < 2e-16 ***
+age_cat10       3.31339    0.11167  29.672  < 2e-16 ***
+age_cat11       3.44467    0.11166  30.850  < 2e-16 ***
+age_cat12       3.52860    0.11201  31.502  < 2e-16 ***
+age_cat13       3.30869    0.11269  29.362  < 2e-16 ***
+sexFemale      -0.30901    0.02446 -12.633  < 2e-16 ***
+race_cat2       0.49958    0.03907  12.786  < 2e-16 ***
+race_cat3       0.36838    0.05656   6.513 7.36e-11 ***
+race_cat4       0.30482    0.07437   4.098 4.16e-05 ***
+race_cat5       0.34844    0.05065   6.880 6.01e-12 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for quasibinomial family taken to be 1.000544)
+
+Number of Fisher Scoring iterations: 6
+
+
+ Interview year sensitivity 
+
+Call:
+svyglm(formula = broader_formula, design = subset(brfss_alt_primary, 
+    year_2025), family = quasibinomial())
+
+Survey design:
+subset(brfss_alt_primary, year_2025)
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    -5.47142    0.12799 -42.750  < 2e-16 ***
+income_cat1     1.14221    0.10138  11.266  < 2e-16 ***
+income_cat2     1.28767    0.09130  14.103  < 2e-16 ***
+income_cat3     1.05574    0.08913  11.845  < 2e-16 ***
+income_cat4     1.12276    0.08090  13.878  < 2e-16 ***
+income_cat5     0.97503    0.07617  12.801  < 2e-16 ***
+income_cat6     0.84403    0.07391  11.419  < 2e-16 ***
+income_cat7     0.68598    0.07129   9.622  < 2e-16 ***
+income_cat8     0.62940    0.07282   8.644  < 2e-16 ***
+income_cat9     0.48463    0.07252   6.683 2.35e-11 ***
+income_cat10    0.26555    0.07960   3.336 0.000849 ***
+education_cat1  0.42231    0.27655   1.527 0.126743    
+education_cat2  0.30940    0.08564   3.613 0.000303 ***
+education_cat3  0.32219    0.06434   5.008 5.51e-07 ***
+education_cat4  0.19942    0.03482   5.727 1.02e-08 ***
+education_cat5  0.25579    0.03275   7.812 5.67e-15 ***
+age_cat2        0.33034    0.15782   2.093 0.036333 *  
+age_cat3        0.96795    0.13982   6.923 4.44e-12 ***
+age_cat4        1.47911    0.13267  11.149  < 2e-16 ***
+age_cat5        2.12654    0.12643  16.820  < 2e-16 ***
+age_cat6        2.47812    0.12212  20.292  < 2e-16 ***
+age_cat7        2.94182    0.12157  24.198  < 2e-16 ***
+age_cat8        3.22457    0.11985  26.906  < 2e-16 ***
+age_cat9        3.30563    0.11811  27.987  < 2e-16 ***
+age_cat10       3.36216    0.11810  28.469  < 2e-16 ***
+age_cat11       3.49600    0.11812  29.598  < 2e-16 ***
+age_cat12       3.57081    0.11843  30.151  < 2e-16 ***
+age_cat13       3.35858    0.11904  28.213  < 2e-16 ***
+sexFemale      -0.31465    0.02532 -12.426  < 2e-16 ***
+race_cat2       0.49753    0.04048  12.292  < 2e-16 ***
+race_cat3       0.37343    0.05866   6.366 1.95e-10 ***
+race_cat4       0.32006    0.07726   4.142 3.44e-05 ***
+race_cat5       0.36428    0.05214   6.987 2.81e-12 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for quasibinomial family taken to be 1.000813)
+
+Number of Fisher Scoring iterations: 6
+
+
+ Geographic sensitivity 
+
+Call:
+svyglm(formula = broader_formula, design = brfss_broader_geo, 
+    family = quasibinomial())
+
+Survey design:
+brfss_broader_geo <- subset(brfss_design, complete.cases(diabetes_alt,income_cat,education_cat,age_cat,sex,race_cat))
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    -5.40989    0.12083 -44.771  < 2e-16 ***
+income_cat1     1.15295    0.09447  12.204  < 2e-16 ***
+income_cat2     1.26118    0.08723  14.458  < 2e-16 ***
+income_cat3     1.07634    0.08476  12.698  < 2e-16 ***
+income_cat4     1.11982    0.07754  14.442  < 2e-16 ***
+income_cat5     0.96475    0.07338  13.148  < 2e-16 ***
+income_cat6     0.83607    0.07110  11.759  < 2e-16 ***
+income_cat7     0.68620    0.06872   9.986  < 2e-16 ***
+income_cat8     0.63334    0.07009   9.036  < 2e-16 ***
+income_cat9     0.49037    0.06995   7.010 2.39e-12 ***
+income_cat10    0.27273    0.07655   3.563 0.000367 ***
+education_cat1  0.39239    0.26994   1.454 0.146055    
+education_cat2  0.30913    0.08033   3.848 0.000119 ***
+education_cat3  0.31528    0.06127   5.146 2.66e-07 ***
+education_cat4  0.19473    0.03331   5.846 5.04e-09 ***
+education_cat5  0.25342    0.03134   8.087 6.16e-16 ***
+age_cat2        0.28974    0.14824   1.954 0.050644 .  
+age_cat3        0.93557    0.13068   7.159 8.12e-13 ***
+age_cat4        1.45413    0.12401  11.726  < 2e-16 ***
+age_cat5        2.08091    0.11800  17.635  < 2e-16 ***
+age_cat6        2.41439    0.11395  21.188  < 2e-16 ***
+age_cat7        2.87895    0.11345  25.376  < 2e-16 ***
+age_cat8        3.15244    0.11176  28.207  < 2e-16 ***
+age_cat9        3.25140    0.10998  29.563  < 2e-16 ***
+age_cat10       3.30066    0.10987  30.041  < 2e-16 ***
+age_cat11       3.42820    0.10992  31.187  < 2e-16 ***
+age_cat12       3.51359    0.11026  31.866  < 2e-16 ***
+age_cat13       3.28524    0.11109  29.573  < 2e-16 ***
+sexFemale      -0.30662    0.02422 -12.658  < 2e-16 ***
+race_cat2       0.49775    0.03903  12.754  < 2e-16 ***
+race_cat3       0.36849    0.05610   6.569 5.08e-11 ***
+race_cat4       0.30565    0.07413   4.123 3.74e-05 ***
+race_cat5       0.33567    0.04745   7.074 1.51e-12 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for quasibinomial family taken to be 0.9991733)
+
+Number of Fisher Scoring iterations: 6
+
+
+ Restricted outcome sensitivity 
+
+Call:
+svyglm(formula = diabetes ~ income_cat + education_cat + age_cat + 
+    sex + race_cat, design = brfss_primary, family = quasibinomial())
+
+Survey design:
+brfss_primary <- subset(brfss_design, primary_eligible)
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    -5.45866    0.12255 -44.543  < 2e-16 ***
+income_cat1     1.15722    0.09849  11.750  < 2e-16 ***
+income_cat2     1.32703    0.08847  15.000  < 2e-16 ***
+income_cat3     1.09088    0.08651  12.610  < 2e-16 ***
+income_cat4     1.14720    0.07819  14.673  < 2e-16 ***
+income_cat5     0.98875    0.07355  13.444  < 2e-16 ***
+income_cat6     0.85274    0.07126  11.966  < 2e-16 ***
+income_cat7     0.69582    0.06885  10.106  < 2e-16 ***
+income_cat8     0.63080    0.07025   8.980  < 2e-16 ***
+income_cat9     0.48794    0.07003   6.968 3.22e-12 ***
+income_cat10    0.27244    0.07670   3.552 0.000382 ***
+education_cat1  0.39918    0.27731   1.439 0.150021    
+education_cat2  0.36397    0.08306   4.382 1.18e-05 ***
+education_cat3  0.32913    0.06283   5.239 1.62e-07 ***
+education_cat4  0.19608    0.03370   5.818 5.95e-09 ***
+education_cat5  0.25425    0.03176   8.005 1.20e-15 ***
+age_cat2        0.30730    0.15017   2.046 0.040731 *  
+age_cat3        0.97794    0.13251   7.380 1.59e-13 ***
+age_cat4        1.49522    0.12600  11.867  < 2e-16 ***
+age_cat5        2.12502    0.12005  17.701  < 2e-16 ***
+age_cat6        2.46446    0.11585  21.272  < 2e-16 ***
+age_cat7        2.94828    0.11541  25.545  < 2e-16 ***
+age_cat8        3.21937    0.11378  28.295  < 2e-16 ***
+age_cat9        3.33509    0.11187  29.811  < 2e-16 ***
+age_cat10       3.37652    0.11179  30.203  < 2e-16 ***
+age_cat11       3.50294    0.11181  31.331  < 2e-16 ***
+age_cat12       3.58466    0.11219  31.952  < 2e-16 ***
+age_cat13       3.35389    0.11287  29.716  < 2e-16 ***
+sexFemale      -0.28679    0.02458 -11.669  < 2e-16 ***
+race_cat2       0.53084    0.03949  13.444  < 2e-16 ***
+race_cat3       0.40929    0.05721   7.154 8.46e-13 ***
+race_cat4       0.33718    0.07508   4.491 7.10e-06 ***
+race_cat5       0.39547    0.05085   7.777 7.43e-15 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for quasibinomial family taken to be 1.002943)
+
+Number of Fisher Scoring iterations: 6
+
+
+ Lonely PSU sensitivity 
+
+Call:
+svyglm(formula = broader_formula, design = brfss_alt_primary, 
+    family = quasibinomial())
+
+Survey design:
+brfss_alt_primary <- subset(brfss_design, alt_eligible)
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    -5.42084    0.12442 -43.568  < 2e-16 ***
+income_cat1     1.12989    0.09930  11.379  < 2e-16 ***
+income_cat2     1.29624    0.08915  14.539  < 2e-16 ***
+income_cat3     1.05797    0.08734  12.113  < 2e-16 ***
+income_cat4     1.11086    0.07935  13.999  < 2e-16 ***
+income_cat5     0.96246    0.07486  12.857  < 2e-16 ***
+income_cat6     0.83105    0.07252  11.460  < 2e-16 ***
+income_cat7     0.68226    0.07000   9.747  < 2e-16 ***
+income_cat8     0.62817    0.07137   8.802  < 2e-16 ***
+income_cat9     0.48601    0.07122   6.824 8.84e-12 ***
+income_cat10    0.26898    0.07790   3.453 0.000554 ***
+education_cat1  0.38593    0.27625   1.397 0.162404    
+education_cat2  0.33918    0.08346   4.064 4.82e-05 ***
+education_cat3  0.31571    0.06316   4.999 5.77e-07 ***
+education_cat4  0.20046    0.03419   5.863 4.54e-09 ***
+education_cat5  0.25435    0.03219   7.902 2.76e-15 ***
+age_cat2        0.29446    0.15256   1.930 0.053590 .  
+age_cat3        0.95187    0.13458   7.073 1.52e-12 ***
+age_cat4        1.46376    0.12794  11.441  < 2e-16 ***
+age_cat5        2.08301    0.12190  17.088  < 2e-16 ***
+age_cat6        2.41854    0.11770  20.548  < 2e-16 ***
+age_cat7        2.89280    0.11716  24.692  < 2e-16 ***
+age_cat8        3.16478    0.11544  27.414  < 2e-16 ***
+age_cat9        3.26467    0.11361  28.736  < 2e-16 ***
+age_cat10       3.31339    0.11351  29.190  < 2e-16 ***
+age_cat11       3.44467    0.11350  30.348  < 2e-16 ***
+age_cat12       3.52860    0.11386  30.990  < 2e-16 ***
+age_cat13       3.30869    0.11454  28.886  < 2e-16 ***
+sexFemale      -0.30901    0.02486 -12.429  < 2e-16 ***
+race_cat2       0.49958    0.03971  12.579  < 2e-16 ***
+race_cat3       0.36838    0.05749   6.408 1.48e-10 ***
+race_cat4       0.30482    0.07560   4.032 5.54e-05 ***
+race_cat5       0.34844    0.05148   6.769 1.30e-11 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for quasibinomial family taken to be 1.000544)
+
+Number of Fisher Scoring iterations: 6
+

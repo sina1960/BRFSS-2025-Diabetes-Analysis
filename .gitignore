@@ -1,0 +1,28 @@
+# Raw BRFSS data (download separately from CDC)
+*.[xX][pP][tT]
+*.zip
+
+# R and RStudio local files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.RData
+*.rdata
+*.rds
+*.RDS
+
+# Analysis backups and older outputs
+BRFSS_final_backup_*/
+reproducibility_baseline/
+results/
+figures/
+
+# Temporary Microsoft Office and operating-system files
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Keep the editable report locally; publish the final PDF
+BRFSS_2025_Diabetes_Research_Report*.docx

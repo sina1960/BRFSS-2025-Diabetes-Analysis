@@ -1,0 +1,11 @@
+PRIMARY: broader diagnosed diabetes (DIABETE4 1 vs 2/3/4).
+SENSITIVITY: restricted 1 vs 3; other responses excluded.
+Geography: exclude Guam and Puerto Rico in primary analysis; full released interview years.
+Descriptive population: geographic eligibility and valid outcome; group estimates also require valid group.
+Regression: complete cases for diabetes, income, education, age, sex, race/ethnicity.
+ORs are not prevalence ratios; associations are cross-sectional, not causal.
+Results in percentages unless explicitly marked proportions; SE in percentage points for prevalence.
+Missingness and distribution plots are unweighted full-release summaries.
+Data dictionary is based on project coding; verify against the official release codebook before publication.
+Run mode: fresh independent run
+Previously verified restricted outputs are not overwritten.

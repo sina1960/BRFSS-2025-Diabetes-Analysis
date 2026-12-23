@@ -1,0 +1,8 @@
+"model","converged","sample_size","finite_coefficients","expected_sample_size"
+"Crude income",TRUE,273287,TRUE,273287
+"Crude education",TRUE,273287,TRUE,273287
+"Primary adjusted",TRUE,273287,TRUE,273287
+"Interview year sensitivity",TRUE,257489,TRUE,257489
+"Geographic sensitivity",TRUE,277732,TRUE,277732
+"Restricted outcome sensitivity",TRUE,263545,TRUE,263545
+"Lonely PSU sensitivity",TRUE,273287,TRUE,273287
