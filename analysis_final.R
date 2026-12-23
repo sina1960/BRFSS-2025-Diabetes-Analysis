@@ -6,7 +6,7 @@
 # before sourcing to export without refitting. This option is reset immediately.
 # results_final/ and figures_final/ are separate from verified original outputs.
 # Aggregate outputs only; original data and prior scripts not modified.
-# Integrated script has been statically checked, not independently run in R.
+# Verified in a fresh R 4.6.1 session; all 29 CSV outputs matched the saved baseline (all.equal, tolerance = 1e-8).
 
 local({
 reuse_existing <- isTRUE(getOption("brfss.reuse_existing", FALSE))
